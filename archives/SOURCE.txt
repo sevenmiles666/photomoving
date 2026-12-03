@@ -1,0 +1,7 @@
+PhotoMoving source snapshot
+
+Source commit: cd29424a454a5457996355c6a053865c4281165f
+Archive: photomoving-source.zip
+The archive contains the tracked source files from the commit above.
+It excludes Git history, user data, model weights, Python runtime and build outputs.
+Follow README.md to restore dependencies and build the app.
