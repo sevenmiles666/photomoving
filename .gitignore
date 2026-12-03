@@ -1,0 +1,39 @@
+# User photographs, generated works and local host state
+/data/
+/qa-data/
+/.qa*/
+/desktop/*state*.json*
+/desktop/evidence/
+
+# Restored runtimes, weights and build output
+/runtime/
+/.venv/
+/model/*.onnx
+/build/
+/desktop/*.exe
+/desktop/*.dll
+/desktop/*.pdb
+/desktop/obj/
+
+# Local caches and editor files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials and personal/environment configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Local-only competition bundles and recordings
+/docs/
+*.zip
+*.mp4
+*.gif
+
+# Downloadable source snapshot
+!/archives/photomoving-source.zip
